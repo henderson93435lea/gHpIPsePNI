@@ -1,0 +1,19 @@
+import random
+
+def generate_random_numbers():
+    random_list = [random.randint(1, 100) for _ in range(10)]
+    return random_list
+
+def get_max_min_sum(numbers):
+    max_num = max(numbers)
+    min_num = min(numbers)
+    sum_nums = sum(numbers)
+    return max_num, min_num, sum_nums
+
+random_numbers = generate_random_numbers()
+max_num, min_num, sum_nums = get_max_min_sum(random_numbers)
+
+print("Random numbers:", random_numbers)
+print("Max number:", max_num)
+print("Min number:", min_num)
+print("Sum of numbers:", sum_nums)
